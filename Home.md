@@ -7,6 +7,6 @@ I'm in my **4th year** and I'm studying a double major in **Immunology** and **G
 You can reach me at ver.chang@mail.utoronto.ca :)
 
 ## Journal entries
-Journal #1: [Account set up](https://github.com/bcb420-2023/Veronica_Chang/wiki/Journal-Entry-%231:-Account-set-up)
+Journal Entry #1: [Account set up](https://github.com/bcb420-2023/Veronica_Chang/wiki/Journal-Entry-%231:-Account-set-up)
 
 ## Assignments
