@@ -25,11 +25,11 @@ Actual time: 1.5 hrs
 * Managed to install Docker and create a container to run the course image with no issues. 
     * Although Docker seems to overwhelm my machine, with > 100% CPU usage regardless of whether the container is running (com.docker.hyperkit).
     * Troubleshooting: tried all of the suggestions in this [GitHub thread](https://github.com/docker/for-mac/issues/6166), still experiencing the same issue.
+
 ## Conclusion
 * I am now ready for the course with my repo and wiki set up. 
 * I will continue to try troubleshooting my issues with Docker. I hope to fix it soon as it looks like it would a great tool for most projects. 
-Ready to start off the course with the repo and wiki all set up.
-Docker will be a great/useful tool for most projects, so excited to learn more of it during the course.
+
 ## References
 Steipe, B., & Isserlin, R. (2022). Chapter 2 Your Course Journal. https://bcb420-2021.github.io/General_course_prep/wiki.html.
 
