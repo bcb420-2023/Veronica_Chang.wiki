@@ -10,13 +10,3 @@ You can reach me at ver.chang@mail.utoronto.ca :)
 Journal Entry #1: [Account set up](https://github.com/bcb420-2023/Veronica_Chang/wiki/Journal-Entry-%231:-Account-set-up)
 
 ## Assignments
-
-## License
-
-This work is licensed under a
-[Creative Commons Attribution 4.0 International License][cc-by].
-
-[![CC BY 4.0][cc-by-image]][cc-by]
-
-[cc-by]: http://creativecommons.org/licenses/by/4.0/
-[cc-by-image]: https://i.creativecommons.org/l/by/4.0/88x31.png
