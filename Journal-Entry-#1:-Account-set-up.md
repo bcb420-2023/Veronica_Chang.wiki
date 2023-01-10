@@ -28,7 +28,7 @@ Actual time: 1.5 hrs
 
 ## Conclusion
 * I am now ready for the course with my repo and wiki set up. 
-* I will continue to try troubleshooting my issues with Docker. I hope to fix it soon as it looks like it would a great tool for most projects. 
+* I will continue to try troubleshooting my issues with Docker. I hope to fix it soon as it looks like it would be a great tool for most projects. (**Edit 2023-01-10:** Emailed Dr Isserlin and was suggested to downgrade my Docker version so I installed 4.4.2 and the CPU usage has greatly decreased).
 
 ## References
 Steipe, B., & Isserlin, R. (2022). Chapter 2 Your Course Journal. https://bcb420-2021.github.io/General_course_prep/wiki.html.
