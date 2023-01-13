@@ -1,8 +1,8 @@
 Welcome to my BCB420 wiki!
 ## About me
-My name is **Veronica Chang**. 
+My name is **Veronica Chang** and I use **she/her** pronouns. 
 
-I'm in my **4th year** and I'm studying a double major in **Immunology** and **Global Health** with a minor in **Biology**. 
+I'm in my **4th year** and I'm studying a double major in **Immunology** and **Global Health** with a minor in **Biology**. I am currently in two labs in the Department of Immunology and the Department of Medical Biophysics. I am interested in infectious and autoimmune diseases and investigating their determinants and mechanisms through wet-lab techniques and single-cell analysis.
 
 You can reach me at ver.chang@mail.utoronto.ca :)
 
