@@ -10,3 +10,4 @@ You can reach me at ver.chang@mail.utoronto.ca :)
 Journal Entry #1: [Account set up](https://github.com/bcb420-2023/Veronica_Chang/wiki/Journal-Entry-%231:-Account-set-up)
 
 ## Assignments
+Homework #1: [Docker](https://github.com/bcb420-2023/Veronica_Chang/wiki/Homework-%231:-Docker)
