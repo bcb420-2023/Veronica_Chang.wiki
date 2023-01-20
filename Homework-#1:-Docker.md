@@ -50,5 +50,5 @@ RUN install2.r \
 This homework assignment was a good opportunity for me to learn how to create a new Docker image and container. I am more comfortable with working with Docker and this will definitely help me for future assignments and projects.
 
 ## References
-Docker. (2023). Get started. https://docs.docker.com/get-started/
+Docker. (2023). Get started. https://docs.docker.com/get-started/ \
 Steipe, B., & Isserlin, R. (2022) Chapter 2 Installing R and RStudio https://bcb420-2023.github.io/R_basics/r-install.html#r_docker
