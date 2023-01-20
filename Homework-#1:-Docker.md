@@ -10,7 +10,7 @@ Learn how to create a Docker image
 
 ## Procedure
 * Install Docker
-    * Already installed Docker in my previous journal entry. 
+    * Already installed Docker in my previous [journal entry](https://github.com/bcb420-2023/Veronica_Chang/wiki/Journal-Entry-%231:-Account-set-up).
 * Create a Container for the course
     * Clone my GitHub repo locally.
     * Create a new Dockerfile with `touch Dockerfile` and pasted the following into the file with TextEdit.
