@@ -44,7 +44,7 @@ RUN install2.r \
 ## Results
 * New image was successfully created and was named `sha256:5c4b5b059404570523046f73bfd769584b422da7ca9e9`.
 * I was able to see the new image running in the Docker desktop app.
-* I created a new RNotebook with code that completes the tasks for the assignment. 
+* I created a new RNotebook with code that completes the tasks for the assignment (found [here](https://github.com/bcb420-2023/Veronica_Chang/blob/main/HW_Docker/HW_Docker.Rmd))
 
 ## Conclusion
 This homework assignment was a good opportunity for me to learn how to create a new Docker image and container. I am more comfortable with working with Docker and this will definitely help me for future assignments and projects.
