@@ -13,7 +13,7 @@ file.info('GEOmetadb.sqlite')`
     * Connect to the data base
     * `con <- DBI::dbConnect(RSQLite::SQLite(),'GEOmetadb.sqlite'`
     * Going to query the database.
-    * I wanted to find a data set that fit the following parameters: the organisms should contain `Homo sapiens` and the title of the series should contain one of `autoimmune`, `lupus`. Technology should be `Highthroughoutput RNA sequencing` and was submitted within the past `10 years`.
+    * I wanted to find a data set that fit the following parameters: the organisms should contain `Homo sapiens` and the title of the series should contain one of `multiple sclerosis`, `lupus`. Technology should be `Highthroughoutput RNA sequencing` and was submitted within the past `10 years`.
 * Clean the data and map to HUGO symbols 
 * Apply Normalization 
 * Interpret, and document
