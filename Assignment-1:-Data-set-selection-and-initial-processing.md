@@ -7,13 +7,22 @@ Lorem ipsum dolor sit amet.
 
 ## Procedure
 * Select an Expression Data Set 
+    * In order to find a data set, you have to prepare the GEOmetadb database.
+    * `if(!file.exists('GEOmetadb.sqlite')) GEOmetadb::getSQLiteFile()
+file.info('GEOmetadb.sqlite')`
+    * Connect to the data base
+    * `con <- DBI::dbConnect(RSQLite::SQLite(),'GEOmetadb.sqlite',`synchronous` = NULL)`
+    * Going to query the database.
+    * I wanted to find a data set that fit the following parameters: the organisms should contain `Homo sapiens` and the title of the series should contain one of `autoimmune`, `lupus`. Technology should be `Highthroughoutput RNA sequencing` and was submitted within the past `10 years`.
 * Clean the data and map to HUGO symbols 
 * Apply Normalization 
 * Interpret, and document
-    * Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
 
 ## Results
-* Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+* I chose the series[GSE111972](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972).
+    * I initially had problems with connecting to the database. It worked the first time but when I tried it again the next day, the same error `Warning: Couldn't set synchronous mode: database disk image is malformed Use `synchronous` = NULL to turn off this warning.` came up. I tried reinstalling it multiple times but it did not work. 
+    * I realized it was because I did not have enough space on my disk. 
 
 ## Conclusion
 * Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
