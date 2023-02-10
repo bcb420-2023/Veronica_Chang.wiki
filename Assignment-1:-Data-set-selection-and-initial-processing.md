@@ -3,7 +3,7 @@ Lorem ipsum dolor sit amet.
 * Consectetur adipiscing elit.
 
 **Started:** 2023-02-02 | **Completed:** 2023-00-00 \
-**Estimated time:** 5 hrs | **Actual time:** X hrs
+**Estimated time:** 10 hrs | **Actual time:** X hrs
 
 ## Procedure
 * Select an Expression Data Set 
@@ -20,7 +20,7 @@ file.info('GEOmetadb.sqlite')`
 
 
 ## Results
-* I chose the series[GSE111972](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972).
+* I chose the series [GSE111972](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972).
     * I initially had problems with connecting to the database. It worked the first time but when I tried it again the next day, the same error `Warning: Couldn't set synchronous mode: database disk image is malformed Use `synchronous` = NULL to turn off this warning.` came up. I tried reinstalling it multiple times but it did not work. 
     * I realized it was because I did not have enough space on my disk. 
 
