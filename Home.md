@@ -11,3 +11,4 @@ Journal Entry #1: [Account set up](https://github.com/bcb420-2023/Veronica_Chang
 
 ## Assignments
 Homework #1: [Docker](https://github.com/bcb420-2023/Veronica_Chang/wiki/Homework-%231:-Docker)
+Assignment #1: [Data set selection and initial processing](https://github.com/bcb420-2023/Veronica_Chang/wiki/Assignment-1:-Data-set-selection-and-initial-processing)
