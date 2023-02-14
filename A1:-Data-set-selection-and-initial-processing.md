@@ -1,9 +1,10 @@
 ## Objective 
-Lorem ipsum dolor sit amet. 
-* Consectetur adipiscing elit.
+Find a suitable data set for analysis throughout the course. 
+* Query the GEO database with the appropriate conditions. 
+* Download the dataset and clean the data. 
 
 **Started:** 2023-02-02 | **Completed:** 2023-00-00 \
-**Estimated time:** 10 hrs | **Actual time:** X hrs
+**Estimated time:** 12 hrs | **Actual time:** 15 hrs
 
 ## Procedure
 * Select an Expression Data Set 
@@ -24,8 +25,17 @@ file.info('GEOmetadb.sqlite')`
     * I initially had problems with connecting to the database. It worked the first time but when I tried it again the next day, the same error `Warning: Couldn't set synchronous mode: database disk image is malformed Use `synchronous` = NULL to turn off this warning.` came up. I tried reinstalling it multiple times but it did not work. 
     * I realized it was because I did not have enough space on my disk. 
 * I created a new RNotebook with code that completes the tasks for the assignment (found [here](https://github.com/bcb420-2023/Veronica_Chang/tree/main/A1))
+* Gene IDs were already annotated according to HGNC
+* The distribution and spread of the samples were similar across all the groups. 
 
 ## Conclusion
-* Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+* Data has been normalized.
+* Gene IDs are already annotated according to HGNC which helped a lot in the process. 
 
 ## References
+Isserlin, R. (2021) Lecture 4 - Exploring the data and basics of Normalization.
+Isserlin, R. (2021) Lecture 5 - Data exploration and Identifier mapping.
+Xie, Y., Dervieux, C., Riederer, E. (2022) R Markdown Cookbook https://bookdown.org/yihui/rmarkdown-cookbook/
+
+
+
