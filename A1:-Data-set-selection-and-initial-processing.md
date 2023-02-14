@@ -34,8 +34,8 @@ file.info('GEOmetadb.sqlite')`
 * Gene IDs are already annotated according to HGNC which helped a lot in the process. 
 
 ## References
-Isserlin, R. (2021) Lecture 4 - Exploring the data and basics of Normalization.
-Isserlin, R. (2021) Lecture 5 - Data exploration and Identifier mapping.
+Isserlin, R. (2021) Lecture 4 - Exploring the data and basics of Normalization. \
+Isserlin, R. (2021) Lecture 5 - Data exploration and Identifier mapping. \
 Xie, Y., Dervieux, C., Riederer, E. (2022) R Markdown Cookbook https://bookdown.org/yihui/rmarkdown-cookbook/
 
 
