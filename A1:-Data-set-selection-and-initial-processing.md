@@ -3,7 +3,7 @@ Find a suitable data set for analysis throughout the course.
 * Query the GEO database with the appropriate conditions. 
 * Download the dataset and clean the data. 
 
-**Started:** 2023-02-02 | **Completed:** 2023-00-00 \
+**Started:** 2023-02-02 | **Completed:** 2023-02-14 \
 **Estimated time:** 12 hrs | **Actual time:** 15 hrs
 
 ## Procedure
