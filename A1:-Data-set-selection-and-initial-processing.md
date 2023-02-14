@@ -27,6 +27,7 @@ file.info('GEOmetadb.sqlite')`
 * I created a new RNotebook with code that completes the tasks for the assignment (found [here](https://github.com/bcb420-2023/Veronica_Chang/tree/main/A1))
 * Gene IDs were already annotated according to HGNC
 * The distribution and spread of the samples were similar across all the groups. 
+* I created a new RNotebook with code that completes the tasks for the assignment (found [here](https://github.com/bcb420-2023/Veronica_Chang/tree/main/A1))
 
 ## Conclusion
 * Data has been normalized.
