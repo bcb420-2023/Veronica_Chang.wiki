@@ -6,7 +6,7 @@ Lorem ipsum dolor sit amet.
 **Estimated time:** X hrs | **Actual time:** X hrs
 
 ## Procedure and Results
-* Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 1. What sort of data is it? What sort of information does it offer us?
 2. When and where was it published? Was it published?
