@@ -8,6 +8,7 @@ You can reach me at ver.chang@mail.utoronto.ca :)
 
 ## Journal
 Journal Entry #1: [Account set up](https://github.com/bcb420-2023/Veronica_Chang/wiki/Journal-Entry-%231:-Account-set-up)
+
 Journal Entry #2: [Annotation sources](https://github.com/bcb420-2023/Veronica_Chang/wiki/J2:-Annotation-sources)
 
 ## Assignments
