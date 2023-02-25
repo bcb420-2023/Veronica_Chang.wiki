@@ -1,6 +1,7 @@
 ## Objective 
-Lorem ipsum dolor sit amet. 
-* Consectetur adipiscing elit.
+* Find and select an annotation source for human genes by reading literature. 
+* Gather information on the dataset according to the questions detailed in this journal assignment. 
+* Summarize how the annotation source contributes to the functional annotation of genes.
 
 **Started:** 2023-02-25 | **Completed:** 2023-02-25 \
 **Estimated time:** 2 hrs | **Actual time:** 1.5 hrs
@@ -26,15 +27,18 @@ My selected annotation source is [PANTHER](http://www.pantherdb.org/)
 
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 
-    Insert
+    Data is exported in tab-delimited TXT file format. This file can be opened in a text editor or a spreadsheet. The data has columns, allowing the user to sort genes by protein family, molecular function, or biological process.
 
 6. What identifiers are associated with these annotations?
 
-    Insert
+    PANTHER uses standard identifiers. A user can search by protein sequence and for genes, the official gene symbol (HGNC), Entrez Gene ID, and GenBank accession number are supported.
 
 
 ## Conclusion
-* Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+* PANTHER is a useful annotation tool that is regularly updated. 
+* It is designed to classify proteins and their genes for high-throughput analysis, with the aim to make genome-scale phylogenetics accessible. 
+* Its web-based interface is easy to navigate.
+
 
 ## References
 Geistlinger, L., Csaba, G., Santarelli, M., Ramos, M., Schiffer, L., Turaga, N., Law, C., Davis, S., Carey, V., Morgan, M., Zimmer, R., & Waldron, L. (2021). Toward a gold standard for benchmarking gene set enrichment analysis. Briefings in bioinformatics, 22(1), 545–556. https://doi.org/10.1093/bib/bbz158
