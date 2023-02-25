@@ -2,8 +2,8 @@
 Lorem ipsum dolor sit amet. 
 * Consectetur adipiscing elit.
 
-**Started:** 2023-00-00 | **Completed:** 2023-00-00 \
-**Estimated time:** X hrs | **Actual time:** X hrs
+**Started:** 2023-02-25 | **Completed:** 2023-02-25 \
+**Estimated time:** 2 hrs | **Actual time:** X hrs
 
 ## Procedure and Results
 Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
