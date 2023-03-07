@@ -11,6 +11,8 @@ Journal Entry #1: [Account set up](https://github.com/bcb420-2023/Veronica_Chang
 
 Journal Entry #2: [Annotation sources](https://github.com/bcb420-2023/Veronica_Chang/wiki/J2:-Annotation-sources)
 
+Journal Entry #3: [g:Profiler](https://github.com/bcb420-2023/Veronica_Chang/wiki/J3:-g:Profiler)
+
 ## Assignments
 Homework #1: [Docker](https://github.com/bcb420-2023/Veronica_Chang/wiki/Homework-%231:-Docker)
 
