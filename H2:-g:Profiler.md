@@ -53,6 +53,6 @@ Both before and after changing the term size to 5 to 200, TFEC was not found in 
 
 
 ## References
-Raudvere U, Kolberg L, Kuzmin I, et al. g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic Acids Res. 2019;47(W1):W191-W198. doi:10.1093/nar/gkz369
+Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo: g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Research 2019; [doi:10.1093/nar/gkz369](https://doi.org/10.1093/nar/gkz369) [[PDF](https://biit.cs.ut.ee/gprofiler/gprofiler_nar_2019.pdf)].
 
 
