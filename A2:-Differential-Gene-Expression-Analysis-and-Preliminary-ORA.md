@@ -22,8 +22,6 @@ F \
 * 
 
 ## References
-Isserlin, R. (2021) Lecture 6 - Differential Expression.
-
-Isserlin, R. (2021) Lecture 7 - Annotation Dataset and Intro to Pathway analysis.
-
+Isserlin, R. (2021) Lecture 6 - Differential Expression. \
+Isserlin, R. (2021) Lecture 7 - Annotation Dataset and Intro to Pathway analysis. \
 Xie, Y., Dervieux, C., Riederer, E. (2022) R Markdown Cookbook https://bookdown.org/yihui/rmarkdown-cookbook/
