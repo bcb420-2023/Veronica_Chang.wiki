@@ -2,8 +2,8 @@
 F \
 * 
 
-**Started:** 2023-03-16 | **Completed:** 2023-03-17 \
-**Estimated time:** 12 hrs | **Actual time:** X hrs
+**Started:** 2023-03-16 | **Completed:** 2023-03-20 \
+**Estimated time:** 12 hrs | **Actual time:** 15 hrs
 
 ## Procedure
 * Conduct differential gene expression analysis with the package edgeR.
