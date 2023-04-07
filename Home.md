@@ -20,3 +20,7 @@ Assignment #1: [Data set selection and initial processing](https://github.com/bc
 Homework #2: [g:Profiler](https://github.com/bcb420-2023/Veronica_Chang/wiki/J3:-g:Profiler)
 
 Assignment #2: [Differential Gene Expression Analysis and Preliminary ORA](https://github.com/bcb420-2023/Veronica_Chang/wiki/A2:-Differential-Gene-Expression-Analysis-and-Preliminary-ORA)
+
+Homework #3: [GSEA](https://github.com/bcb420-2023/Veronica_Chang/wiki/H3:-GSEAr)
+
+Assignment #3: [Gene Set Enrichment and Network Analysis](https://github.com/bcb420-2023/Veronica_Chang/wiki/A3:-Gene-Set-Enrichment-and-Network-Analysis)
