@@ -46,6 +46,20 @@ Before manual layout:
 <img src = "https://user-images.githubusercontent.com/68797712/230781595-37ac7dd0-0748-47e2-8ad9-50533312e47b.png" width = "75%">
 
 
+After collapsing and using CoSE cluster layout:
+
+<img src = "https://user-images.githubusercontent.com/68797712/230785068-846036b4-6b3c-4c73-9186-ffbe3fac773c.png" width = "75%">
+
+<img src = "https://user-images.githubusercontent.com/68797712/230785070-e1a3ff28-718e-4f86-b6ef-e74860f2e300.png" width = "75%">
+
+
+After removing irrelevant nodes/edges:
+
+<img src = "https://user-images.githubusercontent.com/68797712/230785026-c20d8b31-7b46-4b4c-811a-72a088fa90fe.png" width = "75%">
+
+<img src = "https://user-images.githubusercontent.com/68797712/230785023-f18db94f-eae5-4375-a258-420a22a4722c.png" width = "75%">
+
+
 ## Conclusion
 * D
 
