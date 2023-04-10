@@ -2,8 +2,8 @@
 * Perform non-threshold-based Gene Set Enrichment Analysis (GSEA) based on our differential gene expression analysis results from Assignment 2.
 * Identify important genes and pathways in each patient group using network analysis.
 
-**Started:** 2023-04-07 | **Completed:** 2023-04-XX \
-**Estimated time:** 12 hrs | **Actual time:** XX hrs
+**Started:** 2023-04-07 | **Completed:** 2023-04-09 \
+**Estimated time:** 12 hrs | **Actual time:** 18 hrs
 
 ## Procedure
 * **Gene Set Enrichment Analysis**
