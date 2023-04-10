@@ -63,6 +63,7 @@ After removing irrelevant nodes/edges:
 ## Conclusions
 * Publication ready annotated network included in the assignment notebook:
 <img src = "https://user-images.githubusercontent.com/68797712/230787436-b2fe5fef-ff6f-4101-b120-f5e6b6a1e1ff.png" width = "65%">
+
 * There is a lot of overlap between the MS and the CON patients - we can see that the top 5 enriched gene sets we generated with non-threshold GSEA were the same between the downregulated genes in GM vs WM of MS patients and the upregulated genes in GM vs WM of CON patients. 
 * As we did in A2, we found a significant gene set, `Hallmark tnfa signaling via nfkb`. 
    * In A2, we found similar results with ORA and found that the NF-kB pathway is essential in the pathology of MS. 
